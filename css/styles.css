@@ -1,0 +1,50 @@
+/* General */
+body {
+  background-color: #f8f9fa; /* gris claro */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+/* Tarjetas */
+.card {
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+/* Tabla */
+.table th {
+  background-color: #343a40;
+  color: #fff;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #f2f2f2;
+}
+
+/* Último status */
+#ultimoStatus {
+  font-size: 1.1rem;
+  border-radius: 0.5rem;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
